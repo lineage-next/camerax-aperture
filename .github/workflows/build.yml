@@ -36,12 +36,17 @@ jobs:
       working-directory: androidx-main
       run: |
         pushd frameworks/support
-        git fetch aosp bb117e26ce89b888d6f928ff7b604913a1da43f2
+        git fetch aosp 678ffa9bb7ff9b6d63e55a32c452a45716cfdd71
         git checkout FETCH_HEAD
         git am $GITHUB_WORKSPACE/patches/0001-Add-hacky-way-for-us-to-make-certain-camera-IDs-back.patch
         git am $GITHUB_WORKSPACE/patches/0001-camera-video-Expose-some-private-information.patch
         git am $GITHUB_WORKSPACE/patches/0001-camera-view-Expose-onPinchToZoom.patch
         git am $GITHUB_WORKSPACE/patches/0001-camera-view-Expose-output-format.patch
+        git fetch aosp 7b31dafc7dfcb83104ab731fe47751a363eeaa82 && git cherry-pick FETCH_HEAD # Refactor annotation-keep tests, add end-to-end tests
+        git fetch aosp 4bcf9487f280d4140d879b33fe35d990566da626 && git cherry-pick FETCH_HEAD # Update keepanno-tools to 9.5.0-alpha21
+        git fetch aosp b9d21ad9e42ffe4e21b8d1404cf45a27d26db699 && git cherry-pick FETCH_HEAD # Update metalava version to 1.0.0-alpha16
+        git fetch aosp 45989de6e480e3dc792bc9352ecb6d56c1dbcf62 && git cherry-pick FETCH_HEAD # Upgrade to Kotlin 2.4.21
+        git fetch aosp 63a22db4584ab803b5f0de5b5c885637a3e00bc8 && git cherry-pick FETCH_HEAD # Upgrade to Gradle 9.8.0
         popd
 
     - name: Build
