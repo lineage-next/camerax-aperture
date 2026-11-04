@@ -10,7 +10,7 @@
   },
   "createdBy": {
     "gradle": {
-      "version": "9.6.0",
+      "version": "9.8.0",
       "buildId:": "0"
     }
   },
@@ -37,11 +37,11 @@
         {
           "name": "camera-camera2-pipe-testing-1.0.0-alpha01-sources.jar",
           "url": "camera-camera2-pipe-testing-1.0.0-alpha01-sources.jar",
-          "size": 53732,
-          "sha512": "b8fa0181fd58e7b2b6b1a5e52055ec10f377ed14c850d2cc58c0734dc32300658cd92f6d671e2ab10cd6a2e24deb36c7d6606eb241f40a06ec164e68e7b52c8a",
-          "sha256": "de4ff587b15ba13cba58b16973116b0a54541a12126d1c8af87e9d75820445b3",
-          "sha1": "b827e7a87b5951326d5dbdf9001d60e4a22edfd0",
-          "md5": "408db1e0ca7a9f31a4ff3129a3f5378d"
+          "size": 55661,
+          "sha512": "c19331036e17625d0e204a8db9a18277bac019c16c3e13579d0cb456531d0ee74fa8698cc7fbc6d35280e8659776f8913abf4714bc79d9267896e425143ce844",
+          "sha256": "d3df31104e39452976db288543cd23d5831bdcd0af67f0efe2095513237738bf",
+          "sha1": "7d943ed07b0ca7bed9c0b956f4e9e4919be6b29e",
+          "md5": "cde632e158fe2cb7d993049c3b6b38f8"
         }
       ]
     },
@@ -65,7 +65,7 @@
           "group": "org.jetbrains.kotlin",
           "module": "kotlin-stdlib",
           "version": {
-            "requires": "2.1.20"
+            "requires": "2.2.20"
           }
         }
       ],
@@ -83,11 +83,11 @@
         {
           "name": "camera-camera2-pipe-testing-1.0.0-alpha01.aar",
           "url": "camera-camera2-pipe-testing-1.0.0-alpha01.aar",
-          "size": 198948,
-          "sha512": "54c966d8662757f4863359a8ad55287386894eda117dbbcfad0a2f6b66e0d0ac0baf58f4778a37145f52c1ac15b018b69fea6ebe342bf700a129036b5ff74391",
-          "sha256": "417e5edfc79316fc9d586a25c5cfad9efb67511b1201bc6a69f3c4ade3a02120",
-          "sha1": "2f5dc7605bfb9089a48b352529a20826b4ee588d",
-          "md5": "965f86cc496abf507f85342fd7177c64"
+          "size": 207565,
+          "sha512": "015d2a8bcfab29f2d489837a67ff7dfc6054dc71b4a97e9d460085291812ad9c31b3299abb46d232ef5c1548dfdd4dd4992c2502c1fb67fa41b3c04801825f85",
+          "sha256": "22cdbdf326b8eccdb20f1d9bff1f9432f23941b5fae115e2bd3b75490ab78a4b",
+          "sha1": "bf484b3dc300b4719ff3b3d0fa121c34338aa14f",
+          "md5": "edc2491df02064e5270738e373fdaf63"
         }
       ]
     },
@@ -111,28 +111,28 @@
           "group": "androidx.camera",
           "module": "camera-camera2-pipe",
           "version": {
-            "requires": "1.7.0-alpha03"
+            "requires": "1.7.0-rc01"
           }
         },
         {
           "group": "androidx.camera",
           "module": "camera-common-testing",
           "version": {
-            "requires": "1.7.0-alpha03"
+            "requires": "1.7.0-rc01"
           }
         },
         {
           "group": "androidx.camera.featurecombinationquery",
           "module": "featurecombinationquery",
           "version": {
-            "requires": "1.7.0-alpha03"
+            "requires": "1.7.0-rc01"
           }
         },
         {
           "group": "org.jetbrains.kotlin",
           "module": "kotlin-stdlib",
           "version": {
-            "requires": "2.1.20"
+            "requires": "2.2.20"
           }
         },
         {
@@ -164,11 +164,11 @@
         {
           "name": "camera-camera2-pipe-testing-1.0.0-alpha01.aar",
           "url": "camera-camera2-pipe-testing-1.0.0-alpha01.aar",
-          "size": 198948,
-          "sha512": "54c966d8662757f4863359a8ad55287386894eda117dbbcfad0a2f6b66e0d0ac0baf58f4778a37145f52c1ac15b018b69fea6ebe342bf700a129036b5ff74391",
-          "sha256": "417e5edfc79316fc9d586a25c5cfad9efb67511b1201bc6a69f3c4ade3a02120",
-          "sha1": "2f5dc7605bfb9089a48b352529a20826b4ee588d",
-          "md5": "965f86cc496abf507f85342fd7177c64"
+          "size": 207565,
+          "sha512": "015d2a8bcfab29f2d489837a67ff7dfc6054dc71b4a97e9d460085291812ad9c31b3299abb46d232ef5c1548dfdd4dd4992c2502c1fb67fa41b3c04801825f85",
+          "sha256": "22cdbdf326b8eccdb20f1d9bff1f9432f23941b5fae115e2bd3b75490ab78a4b",
+          "sha1": "bf484b3dc300b4719ff3b3d0fa121c34338aa14f",
+          "md5": "edc2491df02064e5270738e373fdaf63"
         }
       ]
     },

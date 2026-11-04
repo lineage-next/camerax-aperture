@@ -10,7 +10,7 @@
   },
   "createdBy": {
     "gradle": {
-      "version": "9.6.0",
+      "version": "9.8.0",
       "buildId:": "0"
     }
   },
@@ -62,7 +62,7 @@
           "group": "org.jetbrains.kotlin",
           "module": "kotlin-stdlib",
           "version": {
-            "requires": "2.1.20"
+            "requires": "2.2.20"
           }
         }
       ],
@@ -70,11 +70,11 @@
         {
           "name": "media3-effect-1.0.0-alpha05.aar",
           "url": "media3-effect-1.0.0-alpha05.aar",
-          "size": 19090,
-          "sha512": "8171c511c10755ab9dd72e4012d80523bf7cfd545cc5614d99c6e4bfcb46afc738de26a2d6b7117611c6fa14b9d3b68b5735103ab010c33c371cff9ee2a657fd",
-          "sha256": "d61cbe4e64259616ed9fac1ce8633a0dd49dcacc20205ab559da2308a3b4bb4d",
-          "sha1": "22853b6fbbd7e01b489c6b510588b836f707d5a3",
-          "md5": "76dbc7d0a02cb27314b42144c0860aa7"
+          "size": 19069,
+          "sha512": "80e7dedbb4cfbba19d0f8b85f831448307bbfd0fe83265456a3a6392782a300a62ae4130ecd01a5000a42996aa206a68eb09fa81c1704e3a90c74e914ce35432",
+          "sha256": "72b4fcb8b5ee778e5ef1d274e92feab9bcf7c7327d3c1fdaf73c78bb0ee4382e",
+          "sha1": "ca84bb7784e95bbc7b583a1a4ce6c8d7a68d73aa",
+          "md5": "bc7523c376683235eab3852ab4120897"
         }
       ]
     },
@@ -126,7 +126,7 @@
           "group": "org.jetbrains.kotlin",
           "module": "kotlin-stdlib",
           "version": {
-            "requires": "2.1.20"
+            "requires": "2.2.20"
           }
         }
       ],
@@ -134,11 +134,11 @@
         {
           "name": "media3-effect-1.0.0-alpha05.aar",
           "url": "media3-effect-1.0.0-alpha05.aar",
-          "size": 19090,
-          "sha512": "8171c511c10755ab9dd72e4012d80523bf7cfd545cc5614d99c6e4bfcb46afc738de26a2d6b7117611c6fa14b9d3b68b5735103ab010c33c371cff9ee2a657fd",
-          "sha256": "d61cbe4e64259616ed9fac1ce8633a0dd49dcacc20205ab559da2308a3b4bb4d",
-          "sha1": "22853b6fbbd7e01b489c6b510588b836f707d5a3",
-          "md5": "76dbc7d0a02cb27314b42144c0860aa7"
+          "size": 19069,
+          "sha512": "80e7dedbb4cfbba19d0f8b85f831448307bbfd0fe83265456a3a6392782a300a62ae4130ecd01a5000a42996aa206a68eb09fa81c1704e3a90c74e914ce35432",
+          "sha256": "72b4fcb8b5ee778e5ef1d274e92feab9bcf7c7327d3c1fdaf73c78bb0ee4382e",
+          "sha1": "ca84bb7784e95bbc7b583a1a4ce6c8d7a68d73aa",
+          "md5": "bc7523c376683235eab3852ab4120897"
         }
       ]
     },
