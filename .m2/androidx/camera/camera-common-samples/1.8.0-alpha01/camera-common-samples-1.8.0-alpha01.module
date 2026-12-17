@@ -1,0 +1,477 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "androidx.camera",
+    "module": "camera-common-samples",
+    "version": "1.8.0-alpha01",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2",
+      "buildId:": "0"
+    }
+  },
+  "variants": [
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencyConstraints": [
+        {
+          "group": "androidx.camera",
+          "module": "camera-camera2",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-camera2-pipe",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-camera2-pipe-testing",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-common",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-common-testing",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-compose",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-core",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-effects",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-effects-play-services",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-extensions",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-lifecycle",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-mlkit-vision",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-testing",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-video",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-view",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        }
+      ],
+      "files": [
+        {
+          "name": "camera-common-samples-1.8.0-alpha01-sources.jar",
+          "url": "camera-common-samples-1.8.0-alpha01-sources.jar",
+          "size": 17219,
+          "sha512": "a3d2e351b8a7e53b8589ebfa121e76a3aea4ec5f6b80d30eef0baf7d8a05132f5d2517078b7cc64dea0743b1d9e0395ae0ec5253180293d4766d49bf57485e1d",
+          "sha256": "190601c405b2a20ad395bb2af8f134015371ba0a2566251e93b5b3eac8c4e1c1",
+          "sha1": "3d9d5d4f7ca58a05d420d5f248729b3c53ad552d",
+          "md5": "0f07b008a098cd66626fbc61c2b6fa29"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "androidx.camera",
+          "module": "camera-camera2",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-camera2-pipe",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-camera2-pipe-testing",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-common",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-common-testing",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-compose",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-core",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-effects",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-effects-play-services",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-extensions",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-lifecycle",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-mlkit-vision",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-testing",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-video",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-view",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        }
+      ],
+      "files": [
+        {
+          "name": "camera-common-samples-1.8.0-alpha01.aar",
+          "url": "camera-common-samples-1.8.0-alpha01.aar",
+          "size": 21309,
+          "sha512": "026436b453ad298abe4d01c9d97ec1b804a5789bbca1e27c10b1a972654bdf5ac0413b29c7d39f615838cc6835f3d6a99528c620d9c996e3915cd83cc7cf388e",
+          "sha256": "1e76132ef3ff18615a7ad41c3cbf3684169226706c5c0f77ae80a0ef007990ec",
+          "sha1": "dcd47d4388fa946a8a010801b1396218f52464c2",
+          "md5": "33469d332000c16f6686654e0ab3afac"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.camera",
+          "module": "camera-common",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          }
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-common-testing",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "androidx.camera",
+          "module": "camera-camera2",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-camera2-pipe",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-camera2-pipe-testing",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-common",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-common-testing",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-compose",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-core",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-effects",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-effects-play-services",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-extensions",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-lifecycle",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-mlkit-vision",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-testing",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-video",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-view",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-common-samples is in atomic group androidx.camera"
+        }
+      ],
+      "files": [
+        {
+          "name": "camera-common-samples-1.8.0-alpha01.aar",
+          "url": "camera-common-samples-1.8.0-alpha01.aar",
+          "size": 21309,
+          "sha512": "026436b453ad298abe4d01c9d97ec1b804a5789bbca1e27c10b1a972654bdf5ac0413b29c7d39f615838cc6835f3d6a99528c620d9c996e3915cd83cc7cf388e",
+          "sha256": "1e76132ef3ff18615a7ad41c3cbf3684169226706c5c0f77ae80a0ef007990ec",
+          "sha1": "dcd47d4388fa946a8a010801b1396218f52464c2",
+          "md5": "33469d332000c16f6686654e0ab3afac"
+        }
+      ]
+    }
+  ]
+}

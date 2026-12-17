@@ -1,0 +1,679 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "androidx.camera",
+    "module": "camera-mlkit-vision",
+    "version": "1.8.0-alpha01",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2",
+      "buildId:": "0"
+    }
+  },
+  "variants": [
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencyConstraints": [
+        {
+          "group": "androidx.camera",
+          "module": "camera-camera2",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-camera2-pipe",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-camera2-pipe-testing",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-common",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-common-testing",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-compose",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-core",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-effects",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-effects-play-services",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-extensions",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-lifecycle",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-testing",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-video",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-view",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        }
+      ],
+      "files": [
+        {
+          "name": "camera-mlkit-vision-1.8.0-alpha01-sources.jar",
+          "url": "camera-mlkit-vision-1.8.0-alpha01-sources.jar",
+          "size": 9840,
+          "sha512": "64fdd46480468e2a839ca4aa228682875b1cc11bc58a06504433ca91cefa8cf8a214a09bcce17973bb0fab26652629c79111f9d279ff152debe645ce0b5b8e7b",
+          "sha256": "b77364e4677a42d704933269b4ba32be9255a9e6ffbc9d4c68f9f38772e0722c",
+          "sha1": "7d7f5593649575658c0d635421035dddf5a7cf10",
+          "md5": "080e3a25fd4872b875fabb08cf55656d"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.8.1"
+          }
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-core",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          }
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-view",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core",
+          "version": {
+            "requires": "1.12.0"
+          }
+        },
+        {
+          "group": "com.google.mlkit",
+          "module": "vision-interfaces",
+          "version": {
+            "requires": "16.0.0",
+            "prefers": "16.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        },
+        {
+          "group": "org.jspecify",
+          "module": "jspecify",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "androidx.camera",
+          "module": "camera-camera2",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-camera2-pipe",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-camera2-pipe-testing",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-common",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-common-testing",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-compose",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-core",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-effects",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-effects-play-services",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-extensions",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-lifecycle",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-testing",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-video",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-view",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        }
+      ],
+      "files": [
+        {
+          "name": "camera-mlkit-vision-1.8.0-alpha01.aar",
+          "url": "camera-mlkit-vision-1.8.0-alpha01.aar",
+          "size": 11770,
+          "sha512": "2e35cd7fb47c0c6c11a6da4c230b490c5cc4464fc4800330983a1bc4776170813d3ba97af77c664beabbdcf390541a493741b46e45fd7f4eb5c753b05ae6811b",
+          "sha256": "20cb417089676d4787f71f0b76371d399f8768c24292c756c32c2f063b393d9f",
+          "sha1": "43d80809b08f453a288a8edb4ed0d69ee924420d",
+          "md5": "30dcf62609e91a0c362c4291c802bdcc"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.8.1"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation-experimental",
+          "version": {
+            "requires": "1.4.1"
+          }
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-core",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          }
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-view",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core",
+          "version": {
+            "requires": "1.12.0"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-basement",
+          "version": {
+            "requires": "18.10.0"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-tasks",
+          "version": {
+            "requires": "18.2.1"
+          }
+        },
+        {
+          "group": "com.google.mlkit",
+          "module": "vision-interfaces",
+          "version": {
+            "requires": "16.0.0",
+            "prefers": "16.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        },
+        {
+          "group": "org.jspecify",
+          "module": "jspecify",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "androidx.camera",
+          "module": "camera-camera2",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-camera2-pipe",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-camera2-pipe-testing",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-common",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-common-testing",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-compose",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-core",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-effects",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-effects-play-services",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-extensions",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-lifecycle",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-testing",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-video",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-view",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        }
+      ],
+      "files": [
+        {
+          "name": "camera-mlkit-vision-1.8.0-alpha01.aar",
+          "url": "camera-mlkit-vision-1.8.0-alpha01.aar",
+          "size": 11770,
+          "sha512": "2e35cd7fb47c0c6c11a6da4c230b490c5cc4464fc4800330983a1bc4776170813d3ba97af77c664beabbdcf390541a493741b46e45fd7f4eb5c753b05ae6811b",
+          "sha256": "20cb417089676d4787f71f0b76371d399f8768c24292c756c32c2f063b393d9f",
+          "sha1": "43d80809b08f453a288a8edb4ed0d69ee924420d",
+          "md5": "30dcf62609e91a0c362c4291c802bdcc"
+        }
+      ]
+    },
+    {
+      "name": "libraryVersionMetadata",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.usage": "library-version-metadata"
+      },
+      "dependencyConstraints": [
+        {
+          "group": "androidx.camera",
+          "module": "camera-camera2",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-camera2-pipe",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-camera2-pipe-testing",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-common",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-common-testing",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-compose",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-core",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-effects",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-effects-play-services",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-extensions",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-lifecycle",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-testing",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-video",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-view",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "camera-mlkit-vision is in atomic group androidx.camera"
+        }
+      ],
+      "files": [
+        {
+          "name": "camera-mlkit-vision-1.8.0-alpha01-versionMetadata.json",
+          "url": "camera-mlkit-vision-1.8.0-alpha01-versionMetadata.json",
+          "size": 1182,
+          "sha512": "21726188c3acbec0e202dd6eba63452c11a094ae11231a4e92250a514723fe7311f8d600c2b4cc17dc8bdca9fceba0e1d5024f7f0cbcdb006ec616e494a88a6b",
+          "sha256": "d31ea6e97340eb314c8d65bcbd91d75e3d3571aafb8f4ff27cc32798d48bea77",
+          "sha1": "239d2018e0ad0e09896f6a402d243a65edafa7ff",
+          "md5": "5f3439b223a5eb211ca40f7d1e3dc9e3"
+        }
+      ]
+    }
+  ]
+}

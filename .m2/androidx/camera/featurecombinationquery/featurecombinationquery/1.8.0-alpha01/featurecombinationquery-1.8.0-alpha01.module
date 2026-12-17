@@ -1,0 +1,191 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "androidx.camera.featurecombinationquery",
+    "module": "featurecombinationquery",
+    "version": "1.8.0-alpha01",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2",
+      "buildId:": "0"
+    }
+  },
+  "variants": [
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencyConstraints": [
+        {
+          "group": "androidx.camera.featurecombinationquery",
+          "module": "featurecombinationquery-play-services",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "featurecombinationquery is in atomic group androidx.camera.featurecombinationquery"
+        }
+      ],
+      "files": [
+        {
+          "name": "featurecombinationquery-1.8.0-alpha01-sources.jar",
+          "url": "featurecombinationquery-1.8.0-alpha01-sources.jar",
+          "size": 20239,
+          "sha512": "78f2d0dcb1ab6b2133603e9a077f9692ab48e4a6d0c1820529b88122c19f16311da6274d4fe8b33e1d742f64f2aeb044d5b6a793664018629c0e16044334f5a9",
+          "sha256": "7c62e13682fab5275aec3ecda47c1e140a90e9f967625700e8b8a70f9fc1e7f7",
+          "sha1": "63c9c85cc8982e8853ad6fe03fada21f5ba6a234",
+          "md5": "7da5bbafa853d4226123543fd3843e9c"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.7.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        },
+        {
+          "group": "org.jspecify",
+          "module": "jspecify",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "androidx.camera.featurecombinationquery",
+          "module": "featurecombinationquery-play-services",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "featurecombinationquery is in atomic group androidx.camera.featurecombinationquery"
+        }
+      ],
+      "files": [
+        {
+          "name": "featurecombinationquery-1.8.0-alpha01.aar",
+          "url": "featurecombinationquery-1.8.0-alpha01.aar",
+          "size": 17813,
+          "sha512": "e5326af7ac0dff163cd64888faef961d112edaf505b541ee9fdaf66c3468b6737132efaadef3f9df05fd48177c52c9bdd6cb474a0ec066fccfc67956d067790b",
+          "sha256": "9306852f18b16ed7c74c2919a1e6733a52af870d8566e5969df26d72e765ff79",
+          "sha1": "8dd0d777cf86f652132cb01ae8e4efda1417d313",
+          "md5": "d50befd5961d49fa89674fd4ee536364"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.7.0"
+          }
+        },
+        {
+          "group": "com.google.auto.value",
+          "module": "auto-value-annotations",
+          "version": {
+            "requires": "1.6.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        },
+        {
+          "group": "org.jspecify",
+          "module": "jspecify",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "androidx.camera.featurecombinationquery",
+          "module": "featurecombinationquery-play-services",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "featurecombinationquery is in atomic group androidx.camera.featurecombinationquery"
+        }
+      ],
+      "files": [
+        {
+          "name": "featurecombinationquery-1.8.0-alpha01.aar",
+          "url": "featurecombinationquery-1.8.0-alpha01.aar",
+          "size": 17813,
+          "sha512": "e5326af7ac0dff163cd64888faef961d112edaf505b541ee9fdaf66c3468b6737132efaadef3f9df05fd48177c52c9bdd6cb474a0ec066fccfc67956d067790b",
+          "sha256": "9306852f18b16ed7c74c2919a1e6733a52af870d8566e5969df26d72e765ff79",
+          "sha1": "8dd0d777cf86f652132cb01ae8e4efda1417d313",
+          "md5": "d50befd5961d49fa89674fd4ee536364"
+        }
+      ]
+    },
+    {
+      "name": "libraryVersionMetadata",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.usage": "library-version-metadata"
+      },
+      "dependencyConstraints": [
+        {
+          "group": "androidx.camera.featurecombinationquery",
+          "module": "featurecombinationquery-play-services",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "featurecombinationquery is in atomic group androidx.camera.featurecombinationquery"
+        }
+      ],
+      "files": [
+        {
+          "name": "featurecombinationquery-1.8.0-alpha01-versionMetadata.json",
+          "url": "featurecombinationquery-1.8.0-alpha01-versionMetadata.json",
+          "size": 2632,
+          "sha512": "2a8965f2f3cf7f463c49aa332ca98c53317bd59639403710a0600082d866228eafbb70dd982d863eca87fb5fbbe349fc7360b73344e3c3c70d18cf0ea1d4084e",
+          "sha256": "472ea38f29a37b5774e21699c8a6c7505ef19f824e9f68a85b24fd7cbce2b2bf",
+          "sha1": "e355831db4a5c2d180e59bb30ead59a3fd3e9fdc",
+          "md5": "b144d08af7a570f3b74e89c625982bc4"
+        }
+      ]
+    }
+  ]
+}

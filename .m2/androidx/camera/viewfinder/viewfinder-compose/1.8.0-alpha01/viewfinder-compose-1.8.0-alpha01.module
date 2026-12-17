@@ -1,0 +1,272 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "androidx.camera.viewfinder",
+    "module": "viewfinder-compose",
+    "version": "1.8.0-alpha01",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2",
+      "buildId:": "0"
+    }
+  },
+  "variants": [
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencyConstraints": [
+        {
+          "group": "androidx.camera.viewfinder",
+          "module": "viewfinder-core",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "viewfinder-compose is in atomic group androidx.camera.viewfinder"
+        },
+        {
+          "group": "androidx.camera.viewfinder",
+          "module": "viewfinder-view",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "viewfinder-compose is in atomic group androidx.camera.viewfinder"
+        }
+      ],
+      "files": [
+        {
+          "name": "viewfinder-compose-1.8.0-alpha01-sources.jar",
+          "url": "viewfinder-compose-1.8.0-alpha01-sources.jar",
+          "size": 24895,
+          "sha512": "022d31f38a5cd0fc47d65c42f1f86f2055e7c18664988fbc1c9890eb8e4ed17004bbd4e44d435c04a1fff11091373b7ff7d3cc486a0f05d54c4c61394da1f2d7",
+          "sha256": "2c52b4b85764d8174ca09ccb1301f7f852b8b73ee270cbcd5e899290b5c17ea5",
+          "sha1": "4e6aed55e38673105a6d505ec95842e7253ba9a2",
+          "md5": "c826913ea989dd4d3324acd2527f9325"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.camera.viewfinder",
+          "module": "viewfinder-core",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "androidx.camera.viewfinder",
+          "module": "viewfinder-core",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "viewfinder-compose is in atomic group androidx.camera.viewfinder"
+        },
+        {
+          "group": "androidx.camera.viewfinder",
+          "module": "viewfinder-view",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "viewfinder-compose is in atomic group androidx.camera.viewfinder"
+        }
+      ],
+      "files": [
+        {
+          "name": "viewfinder-compose-1.8.0-alpha01.aar",
+          "url": "viewfinder-compose-1.8.0-alpha01.aar",
+          "size": 82595,
+          "sha512": "f856e80963b722602bb7918b5dd136b153914ff256ccd5fd6f608b915ea0cfa36d56bc64ad1f56502b3d65c2ccddaec6169a0a494b36a519c75c45b537c0ec63",
+          "sha256": "680819db9701f57ff08356ac4b74ab5b65ccffe36327c3d5a89ff6703e87c3f2",
+          "sha1": "ada36b11f3659b90ce7384aadcbf87a51efaa10d",
+          "md5": "e1cb6c89ea67cad083500eb6c6fbb0f2"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.7.0"
+          }
+        },
+        {
+          "group": "androidx.camera.viewfinder",
+          "module": "viewfinder-core",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          }
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation-layout",
+          "version": {
+            "requires": "1.6.1"
+          }
+        },
+        {
+          "group": "androidx.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.6.1"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.7.8"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui-geometry",
+          "version": {
+            "requires": "1.7.8"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui-graphics",
+          "version": {
+            "requires": "1.7.8"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui-unit",
+          "version": {
+            "requires": "1.7.8"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui-util",
+          "version": {
+            "requires": "1.7.8"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "androidx.camera.viewfinder",
+          "module": "viewfinder-core",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "viewfinder-compose is in atomic group androidx.camera.viewfinder"
+        },
+        {
+          "group": "androidx.camera.viewfinder",
+          "module": "viewfinder-view",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "viewfinder-compose is in atomic group androidx.camera.viewfinder"
+        }
+      ],
+      "files": [
+        {
+          "name": "viewfinder-compose-1.8.0-alpha01.aar",
+          "url": "viewfinder-compose-1.8.0-alpha01.aar",
+          "size": 82595,
+          "sha512": "f856e80963b722602bb7918b5dd136b153914ff256ccd5fd6f608b915ea0cfa36d56bc64ad1f56502b3d65c2ccddaec6169a0a494b36a519c75c45b537c0ec63",
+          "sha256": "680819db9701f57ff08356ac4b74ab5b65ccffe36327c3d5a89ff6703e87c3f2",
+          "sha1": "ada36b11f3659b90ce7384aadcbf87a51efaa10d",
+          "md5": "e1cb6c89ea67cad083500eb6c6fbb0f2"
+        }
+      ]
+    },
+    {
+      "name": "libraryVersionMetadata",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.usage": "library-version-metadata"
+      },
+      "dependencyConstraints": [
+        {
+          "group": "androidx.camera.viewfinder",
+          "module": "viewfinder-core",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "viewfinder-compose is in atomic group androidx.camera.viewfinder"
+        },
+        {
+          "group": "androidx.camera.viewfinder",
+          "module": "viewfinder-view",
+          "version": {
+            "requires": "1.8.0-alpha01"
+          },
+          "reason": "viewfinder-compose is in atomic group androidx.camera.viewfinder"
+        }
+      ],
+      "files": [
+        {
+          "name": "viewfinder-compose-1.8.0-alpha01-versionMetadata.json",
+          "url": "viewfinder-compose-1.8.0-alpha01-versionMetadata.json",
+          "size": 2878,
+          "sha512": "c1d8a0d118c10d677bde597aa5e1f46867592b52b22f6c45b77bf81bbb301c01f3f9e141241d49d55cccf72fb510d659c9fda95357f78eeaaecec4f2e20f23c9",
+          "sha256": "bb80a51cce2aea673b27f66a9990e8fd72fda99e8817131518a46444a1a4c3e6",
+          "sha1": "978a5c666fb68e9fdc703165b14e1644ff7e89d6",
+          "md5": "2090acf605e8ff8c45ca742af2c85591"
+        }
+      ]
+    }
+  ]
+}
